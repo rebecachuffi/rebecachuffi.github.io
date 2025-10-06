@@ -22,4 +22,6 @@ University of Brasília (UnB), Brazil
 ## Projects 
 - [PUC Rio (2025) - Projeto Hapiness Score (Ciência de Dados)](https://github.com/rebecachuffi/mvp1/blob/main/MVP1_RebecaChuffi.ipynb)
 - [Projeto Plano de Saúde x Taxa de Churn (Ciência de Dados)](https://github.com/rebecachuffi/projetos/blob/main/Cassi_RebecaChuffi.ipynb)
+- [PUC Rio (2025) - Projeto Fraudes em Transações (Ciência de Dados)](https://github.com/rebecachuffi/mvp2/blob/main/MVP2_RebecaChuffi.ipynb)
+- [Otimização de RNA (Redes Neurais)](https://github.com/rebecachuffi/Redes-Neurais-1---2025/blob/main/Lista_1_RebecaChuffi.pdf)
 

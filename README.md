@@ -24,4 +24,6 @@ University of Brasília (UnB), Brazil
 - [Projeto Plano de Saúde x Taxa de Churn (Ciência de Dados)](https://github.com/rebecachuffi/projetos/blob/main/Cassi_RebecaChuffi.ipynb)
 - [PUC Rio (2025) - Projeto Fraudes em Transações (Ciência de Dados)](https://github.com/rebecachuffi/mvp2/blob/main/MVP2_RebecaChuffi.ipynb)
 - [Otimização de RNA (Redes Neurais)](https://github.com/rebecachuffi/Redes-Neurais-1---2025/blob/main/Lista_1_RebecaChuffi.pdf)
+- [Ajustando uma RNA (Redes Neurais)](https://github.com/rebecachuffi/Redes-Neurais-1---2025/blob/main/Lista_2_RebecaChuffi.qmd)
+- [Avaliando uma rede neural (Redes Neurais)](https://github.com/rebecachuffi/Redes-Neurais-1---2025/blob/main/Lista3_RebecaChuffi.qmd)
 

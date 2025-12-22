@@ -1,4 +1,4 @@
-# Data Scientist
+# Data Scientist and Mathematician
 ## Education
 
 *   MBA Data Science and Analytics (2025-2026)

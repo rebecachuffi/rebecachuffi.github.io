@@ -29,7 +29,7 @@ University of Brasília (UnB), Brazil
 
 
 ## Projects 
-- [Calango no ponto- Projeto Redes Neurais (Universidade de Brasilia)]([https://github.com/rebecachuffi/mvp3/blob/main/MVP_Rebeca_Chuffi_Engenharia_De_Dados.ipynb](https://github.com/rebecachuffi/calango-no-ponto))
+- [Calango no ponto- Projeto Redes Neurais (Universidade de Brasilia)](https://github.com/rebecachuffi/calango-no-ponto)
 - [PUC Rio (2025) - Projeto Hapiness Score (Data Analytics)](https://github.com/rebecachuffi/mvp1/blob/main/MVP1_RebecaChuffi.ipynb)
 - [Projeto Plano de Saúde x Taxa de Churn (Ciência de Dados)](https://github.com/rebecachuffi/projetos/blob/main/Cassi_RebecaChuffi.ipynb)
 - [PUC Rio (2025) - Projeto Fraudes em Transações (Machine Learning)](https://github.com/rebecachuffi/mvp2/blob/main/MVP2_RebecaChuffi.ipynb)
